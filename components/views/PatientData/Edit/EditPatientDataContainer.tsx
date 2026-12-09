@@ -19,7 +19,7 @@ export default async function EditPatientDataContainer({
             <div className="text-foreground text-2xl font-bold mb-2">
               Data Tidak Ditemukan
             </div>
-            <Link href={"/dashboard"}>
+            <Link href={"/beranda"}>
               <Button className="bg-primary hover:bg-primary/70">
                 Kembali
               </Button>

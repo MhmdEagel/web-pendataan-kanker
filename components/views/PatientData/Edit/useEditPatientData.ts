@@ -103,7 +103,7 @@ export function useEditPatientData({
     }
     setIsPending(false);
     toast.success(res.success);
-    // router.push("/dashboard/data-pasien");
+    // router.push("/beranda/data-pasien");
   };
 
   return {

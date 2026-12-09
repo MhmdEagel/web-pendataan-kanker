@@ -34,7 +34,7 @@ export const useFilterData = () => {
         }
       }
     });
-    router.push(`/dashboard/data-pasien?${query.toString()}`);
+    router.push(`/beranda/data-pasien?${query.toString()}`);
     form.reset();
   };
   return {

@@ -275,7 +275,7 @@ export default function FilterDataForm() {
             <Button
               type="button"
               onClick={() => {
-                router.replace("/dashboard/data-pasien");
+                router.replace("/beranda/data-pasien");
               }}
               className="w-fit bg-red-600 hover:bg-red-600/80"
             >

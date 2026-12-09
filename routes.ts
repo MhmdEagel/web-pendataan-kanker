@@ -6,4 +6,4 @@ export const authRoutes = [
 ];
 
 export const apiAuthPrefix = "/api/auth";
-export const dashboardPrefix = "/dashboard";
+export const berandaPrefix = "/beranda";

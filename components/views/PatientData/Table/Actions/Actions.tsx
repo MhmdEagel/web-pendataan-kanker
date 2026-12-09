@@ -24,13 +24,13 @@ export default function Actions({ id }: { id: string }) {
       <PopoverContent side="left" className="w-fit">
         <div className="gap-4 flex flex-col">
           <DeleteDialog patientId={id} setOpen={setOpen} />
-          <Link href={`/dashboard/data-pasien/${id}/edit`}>
+          <Link href={`/beranda/data-pasien/${id}/edit`}>
             <Button variant={"ghost"}>
               <Pen />
               Edit
             </Button>
           </Link>
-          <Link href={`/dashboard/data-pasien/${id}`}>
+          <Link href={`/beranda/data-pasien/${id}`}>
             <Button variant={"ghost"}>
               <ExternalLink />
               Detail

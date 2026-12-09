@@ -25,7 +25,7 @@ export const deleteData = async (formData: FormData) => {
   } catch {
     return { status: "error", message: "terjadi kesalahan" };
   } finally {
-    revalidatePath("/dashboard/data-pasien")
+    revalidatePath("/beranda/data-pasien")
     return {status: "success", message: "data berhasil dihapus"}
   }
 };

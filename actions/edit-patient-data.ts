@@ -265,7 +265,7 @@ export async function editPatientData(
       },
     });
 
-    revalidatePath("/dashboard");
+    revalidatePath("/beranda");
     return { success: "Data berhasil diubah", error: null };
   } catch (e) {
     console.error(e);

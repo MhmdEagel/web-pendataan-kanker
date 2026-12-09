@@ -36,7 +36,7 @@ async function DetailDataCard({ patientId }: { patientId: string }) {
         <div className="text-foreground text-2xl font-bold mb-2">
           Data Tidak Ditemukan
         </div>
-        <Link href={"/dashboard/data-pasien"}>
+        <Link href={"/beranda/data-pasien"}>
           <Button className="bg-[#157145] hover:bg-[#157145]/70">
             Kembali
           </Button>
@@ -53,10 +53,10 @@ async function DetailDataCard({ patientId }: { patientId: string }) {
     <div className="grid gap-4">
       <div>
         <Button>
-          <Link href={"/dashboard/data-pasien"}>Kembali</Link>
+          <Link href={"/beranda/data-pasien"}>Kembali</Link>
         </Button>
         <Button>
-          <Link href={`/dashboard/data-pasien/${patientId}/edit`}>Edit</Link>
+          <Link href={`/beranda/data-pasien/${patientId}/edit`}>Edit</Link>
         </Button>
       </div>
       <Card>

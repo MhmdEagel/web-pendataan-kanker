@@ -147,7 +147,7 @@ export async function addPatientData(data: z.infer<typeof newPatientSchema>) {
       },
     });
 
-    revalidatePath("/dashboard");
+    revalidatePath("/beranda");
     return { success: "Data berhasil ditambah", error: null };
   } catch (e) {
     return { success: null, error: (e as Error).message };

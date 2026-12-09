@@ -492,7 +492,7 @@ export default function EditPatientData() {
                 <Button
                   type="button"
                   onClick={() => {
-                    router.push("/dashboard/data-pasien");
+                    router.push("/beranda/data-pasien");
                   }}
                   className="px-6 py-2 bg-[#E7000B] hover:bg-[#E7000B]/70 text-white rounded-lg"
                 >

@@ -24,7 +24,7 @@ export const useLogin = () => {
       if (res.success) {
         form.reset();
         toast.success(res.success);
-        router.replace("/dashboard");
+        router.replace("/beranda");
       }
       if (res.error) {
         form.reset();

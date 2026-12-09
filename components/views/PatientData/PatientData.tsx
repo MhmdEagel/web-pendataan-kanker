@@ -11,7 +11,7 @@ export default function PatientData() {
     <div className="space-y-4">
       <FilterData />
       <div>
-        <Link className="mb-4" href={"/dashboard/data-pasien/tambah-data"}>
+        <Link className="mb-4" href={"/beranda/data-pasien/tambah-data"}>
           <Button className="bg-blue-600 hover:bg-primary/70">
             <Plus /> Tambah woi
           </Button>

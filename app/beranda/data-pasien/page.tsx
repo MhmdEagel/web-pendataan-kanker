@@ -18,7 +18,7 @@ export default async function PatientDataPage({
     <div className="space-y-4">
       <div>
         <FilterData />
-        <Link className="mb-4" href={"/dashboard/data-pasien/tambah-data"}>
+        <Link className="mb-4" href={"/beranda/data-pasien/tambah-data"}>
           <Button className="bg-primary hover:bg-primary/70">
             <Plus /> Tambah Data
           </Button>

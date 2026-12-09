@@ -29,25 +29,25 @@ export default function DashboardNav() {
         <div className="w-fit border-b-[1.5px]">
           <DashboardNavItem
             isActive={
-              "/dashboard" == pathname &&
+              "/beranda" == pathname &&
               !isDetailParams &&
               !isDetailSicknessParams
             }
-            href={"/dashboard"}
+            href={"/beranda"}
           >
             <ChartArea size={16} />
             <span className="text-sm sm:text-base">Ringkasan</span>
           </DashboardNavItem>
           <DashboardNavItem
             isActive={isDetailParams ? true : false}
-            href={"/dashboard?isDetail=true&kabupaten=Pekanbaru"}
+            href={"/beranda?isDetail=true&kabupaten=Pekanbaru"}
           >
             <TableOfContents size={16} />
             <span className="text-sm sm:text-base">Detail</span>
           </DashboardNavItem>
           <DashboardNavItem
             isActive={isDetailSicknessParams ? true : false}
-            href={"/dashboard?isDetailSickness=true&checkup=Klinis"}
+            href={"/beranda?isDetailSickness=true&checkup=Klinis"}
           >
             <Table size={16} />
             <span className="text-sm sm:text-base">Detail Penyakit</span>
@@ -67,7 +67,7 @@ export default function DashboardNav() {
                   key={item.label}
                   onClick={() => {
                     router.push(
-                      `/dashboard?isDetail=true&kabupaten=${item.label}`,
+                      `/beranda?isDetail=true&kabupaten=${item.label}`,
                     );
                   }}
                 >
@@ -91,7 +91,7 @@ export default function DashboardNav() {
                   key={item.label}
                   onClick={() => {
                     router.push(
-                      `/dashboard?isDetailSickness=true&checkup=${item.label}`,
+                      `/beranda?isDetailSickness=true&checkup=${item.label}`,
                     );
                   }}
                 >
