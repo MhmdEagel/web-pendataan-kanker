@@ -18,7 +18,7 @@ export default auth(async function proxy(req) {
 
   if (isAuthRoute) {
     if (isLoggedIn) {
-      return NextResponse.redirect(new URL("/dashboard", nextUrl));
+      return NextResponse.redirect(new URL("/beranda", nextUrl));
     }
     return NextResponse.next();
   }
